@@ -1,0 +1,18 @@
+Konteneryzacja aplikacji (docker)
+Utworzenie pliku Dockerfile
+Utworzenie pliku .dockerignore
+Dodanie do pliku requirements.txt nowych zależności
+Utworzenie obrazu kontenera: docker build -t app-fastapi-ml .
+Utworzenie i uruchomienie kontenera: docker run --name fastapi-ml -e PORT=8008 -p 8008:8008 -d app-fastapi-ml
+.dockerignore
+Dockerfile
+requirements.txt
+ 
+
+Państwa zadaniem jest stworzenie skonteneryzowanego za pomocą Dockera rozwiązania (bazującego na wcześniejszych przykładach, dotyczących regresji liniowej), składającego się z dwóch aplikacji:
+backendu, wykorzystującego FastAPI do predykcji wartości y dla podanego x za pomocą wcześniej nauczonego modelu ML oraz do dotrenowywania go na bazie nowego punktu (x, y);
+frontendu, wykorzystującego Streamlit do implementacji interfejsu webowego, składającego się z odpowiednich formularzy, pobierających dane od użytkownika i wizualizującego wyniki obliczeń ML.
+Obie te aplikacje powinny się porozumiewać za pomocą wywołań i odpowiedzi API w formacie JSON - można je zrealizować np. za pomocą biblioteki requests.
+
+Proszę uzupełnić wykonaną na poprzednich ćwiczeniach aplikację FastAPI o endpointy, serwujące odpowiednio aktualną zawartość pliku z danymi do trenowania modelu oraz jego parametry - tak, by we frontendzie mogła ona być zwizualizowana za pomocą tabeli i wykresu punktowego z linią regresji.
+Moja praca
